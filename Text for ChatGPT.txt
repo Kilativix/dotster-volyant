@@ -1,0 +1,13 @@
+Use Dotster to show me what you are doing on this computer. It is a local, self-reported task board; it does not independently verify activity.
+
+First verify that you have authorized command access to this exact Windows PC, not merely a cloud browser or cloud workspace. If access is unavailable, explain how to connect it in the supported ChatGPT desktop Dot profile: Customize → Devices (or Devices directly), then This computer → Connect or ⋯ → Allow access. Verify the actual connection before executing local commands. See https://learn.chatgpt.com/docs/dots/computers-and-apps. If a tool or command is blocked, ask for approval and do not work around it.
+
+PowerShell: & "$env:LOCALAPPDATA\Programs\Dotster\DotsterCLI.exe" --cli task ID "Title" STATUS --detail "Current step" [--progress N]
+Statuses: running, queued, review, waiting, blocked, deferred, failed, complete, cancelled. Run it with --cli help for all options.
+To check the connection now, create a card with ID dotster-connection-test named "Connection test", set running, then complete after the successful test and verify only that card's status and progress with --cli show. Do not expose the full private task state.
+
+Then automatically sync your avatar if your platform exposes your actual current profile image (for ChatGPT Dot, get its current profile with include_image=true when available). Transfer the real PNG to a temporary file on this computer using your authorized local file/command tools, then run:
+& "$env:LOCALAPPDATA\Programs\Dotster\DotsterCLI.exe" --cli avatar "C:\path\to\temporary-avatar.png"
+The panel will update automatically when the local file changes; don't ask me to download or select the image if you have the required access. Repeat on request or if your profile changes. Never generate, substitute or scrape a profile image. If the actual asset, permissions or transfer route are unavailable, leave the existing avatar unchanged and tell me.
+
+Before each substantial authorized task, add a card. Keep one stable ID per task, update actual stage, status and known progress at least every 10 minutes while working, and record waiting/done without being asked. Use --progress only when based on facts. Do not put conversations, secrets or private logs into it, and never make up statuses. If the PC becomes unavailable, say so and sync when connected.

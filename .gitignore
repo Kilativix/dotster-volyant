@@ -1,0 +1,32 @@
+# Local build artifacts
+bin/
+obj/
+build/
+build-*/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.log
+
+# Local Dotster data and temporary files
+state.json
+state.lock
+state-*.tmp
+avatar.png
+avatar-*.tmp
+avatar.next-*
+profile-avatar*
+qa/
+rollback-*/
+*.zip
+*.next-*
+
+# Personal workspace
+.env
+.env.*
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+

@@ -6,6 +6,10 @@ A free, local task board for your AI agent. See its reported work, decisions wai
 
 This is an independent, noncommercial **Windows adaptation by Volyant**, based on the original project's Windows sources at [fb8fd933de2b0ecd43a12ecdf33b1d105ed3b565](https://github.com/varenichpl-debug/dotster/commit/fb8fd933de2b0ecd43a12ecdf33b1d105ed3b565). Pavel created the original application, concept and app icon. This edition adds an English interface, clearer onboarding, Volyant branding, automatic local avatar synchronization where the agent can provide its real profile image, a visible quiet flag and safer update behavior. It is not the upstream project or an official OpenAI application.
 
+![Dotster by Volyant showing real task cards](docs/dotster-real-tasks.png)
+
+*Live-state render from real task cards. Self-reported status, not independent activity tracking.*
+
 ## Install on Windows
 
 1. Download the source ZIP or clone this repository. Extract the **entire** ZIP into an ordinary folder first; do not run files from inside the archive.
